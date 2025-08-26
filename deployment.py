@@ -3,7 +3,7 @@ import pandas as pd
 import numpy as np
 from tensorflow.keras.models import load_model
 import joblib
-model = load_model(r"C:\Users\chira\OneDrive\Desktop\All_projects\weather_prediction\best_weather_lstm (1).h5",compile=False)
+model = load_model("best_weather_lstm (1).h5",compile=False)
 scaler = joblib.load("scaler_multi.pkl")
 st.title("☁️ next day tempreature prediction ")
 uploader=st.file_uploader("please upload a CSV file..",type=['csv'])
